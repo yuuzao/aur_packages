@@ -1,7 +1,7 @@
 # Maintainer: Xavier Francisco <echo moc.liamg@ocsicnarf.n.reivax | rev>
 
 pkgname=dagu-bin
-pkgver=2.29.2
+pkgver=2.29.4
 pkgrel=1
 pkgdesc="Lightweight workflow orchestration engine with web UI"
 arch=('x86_64' 'aarch64' 'armv7h' 'armv6h')
@@ -34,10 +34,10 @@ source_armv6h=("${pkgname}-${pkgver}-armv6h.tar.gz::${_base_url}/dagu_${pkgver}_
 sha256sums=('357b15548ece40020b9750b40a56be8999b3931bd3988c8c1f6bcc68060abdca'
             '9432ee987f778d4cc3bcbd079f14bd344f3a41c6b028b7030fc58bb93d359184'
             'f725048b000fbec3877001ab76de0ea778e857df77d53525efbd7daf20b414d4')
-sha256sums_x86_64=('d13f523706efb9fd864b31821d29441d813c7ffdd37eb022aee3077dddb6c803')
-sha256sums_aarch64=('db5ea7c6f8f224742ed7dd9d4352617f7902bb0349aaaee7c610548598569fd0')
-sha256sums_armv7h=('ccd80f2f2055c2d398fd02208656a8a4bf6b22dfed770302f8fdcce19719bf63')
-sha256sums_armv6h=('ec0759179a9180f68fd824b93e3423ee0d946217d3d4c4a6f11c83c10942ed4a')
+sha256sums_x86_64=('470cb19329cc6a792a1144363ce33f874ef8af224335393f13234cacd4fa8a39')
+sha256sums_aarch64=('f6480b5ba66bed13c44884d9d38a9f8d39eb33afca9e2a551ba2e5581879d5e1')
+sha256sums_armv7h=('d17ef5c01391c18741a89e7251e09d7509e9878af86ee2b379f57ab4fa45321e')
+sha256sums_armv6h=('be20af8a8ef1f6370b594deba131e2b1758edf8f55c7c8351716284f199a42ae')
 
 
 package() {
