@@ -2,7 +2,7 @@
 # 预编译的 DeepSeek Harness Linux x86_64 运行时，附带 dsh-web.service 系统服务管理。
 
 pkgname=deepseek-harness-bin
-pkgver=0.3.0rc.2
+pkgver=0.3.0rc.3
 pkgrel=1
 pkgdesc='DeepSeek Harness CLI and agent harness (prebuilt binary)'
 arch=('x86_64')
@@ -28,7 +28,7 @@ sha256sums=('c16451e3beffa931e10d8dbda913b1360fba0c47746bc11c98eea1c05a1511a2'
             '46575fcd92813783ab0beffbb1cedd95e941bca6d08e66fc75954957bbd9ab27'
             '567ea06e64c636703c44500d7754171ab0aaad820256f27afdb7cfdbefff5b72'
             'e9051dbf74fab7ab83e2cf87b5eb1a5e0ef6aa61b596740dad0688a451bdea70')
-sha256sums_x86_64=('21cb8df424da42d8605bb4bb214d1fa6ed346eb9b6e200cee428a151d4f1af93')
+sha256sums_x86_64=('209455022f658e6c6cd1ca04a5e2be3ff8c89db32388efc067306c260423bc4b')
 
 package() {
   install -d "$pkgdir/usr/lib/deepseek-harness" "$pkgdir/usr/bin"

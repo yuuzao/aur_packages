@@ -1,6 +1,6 @@
 pkgbase = deepseek-harness-bin
 	pkgdesc = DeepSeek Harness CLI and agent harness (prebuilt binary)
-	pkgver = 0.3.0rc.2
+	pkgver = 0.3.0rc.3
 	pkgrel = 1
 	url = https://github.com/deepseek-ai/deepseek-harness
 	install = deepseek-harness-bin.install
@@ -22,7 +22,7 @@ pkgbase = deepseek-harness-bin
 	sha256sums = 46575fcd92813783ab0beffbb1cedd95e941bca6d08e66fc75954957bbd9ab27
 	sha256sums = 567ea06e64c636703c44500d7754171ab0aaad820256f27afdb7cfdbefff5b72
 	sha256sums = e9051dbf74fab7ab83e2cf87b5eb1a5e0ef6aa61b596740dad0688a451bdea70
-	source_x86_64 = deepseek-harness-bin-0.3.0rc.2-x86_64.tar.gz::https://github.com/yuuzao/aur_packages/releases/download/v0.3.0rc.2/deepseek-harness-v0.3.0rc.2-linux-x64.tar.gz
-	sha256sums_x86_64 = 21cb8df424da42d8605bb4bb214d1fa6ed346eb9b6e200cee428a151d4f1af93
+	source_x86_64 = deepseek-harness-bin-0.3.0rc.3-x86_64.tar.gz::https://github.com/yuuzao/aur_packages/releases/download/v0.3.0rc.3/deepseek-harness-v0.3.0rc.3-linux-x64.tar.gz
+	sha256sums_x86_64 = 209455022f658e6c6cd1ca04a5e2be3ff8c89db32388efc067306c260423bc4b
 
 pkgname = deepseek-harness-bin
