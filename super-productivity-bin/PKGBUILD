@@ -1,7 +1,7 @@
 # Maintainer: yuuzao
 # Stable upstream binary distribution; maintained independently of AUR.
 pkgname=super-productivity-bin
-pkgver=20.3.2
+pkgver=20.4.0
 pkgrel=1
 pkgdesc='Task management with timeboxing and time tracking (official binaries)'
 arch=('x86_64')
@@ -21,7 +21,7 @@ options=('!strip' '!debug')
 source=("LICENSE-$pkgver::https://raw.githubusercontent.com/super-productivity/super-productivity/v$pkgver/LICENSE")
 source_x86_64=("$pkgname-$pkgver-amd64.deb::https://github.com/super-productivity/super-productivity/releases/download/v$pkgver/superProductivity-amd64.deb")
 sha256sums=('2e279de19632b5694d24b0ac06fd5b837ec487bf821302d9ce195379850a5fcb')
-sha256sums_x86_64=('f01cac8cca0a8bd4159bb1ed70c4df49a1c8c40de52c1afaf4f268e4fb9fdada')
+sha256sums_x86_64=('9c61c6eae916fcfd23cd1247d0f7a0a4a660ebd5b8ab9bf1e3712a41dd8a34c3')
 
 package() {
   # makepkg extracts the deb's ar container; unpack only its data payload.
